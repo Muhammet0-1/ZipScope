@@ -1,3 +1,5 @@
+> **Taşındı:** Bu araç artık [lordms-devtools](https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/zipscope) içinde geliştiriliyor. Bu depo arşivlendi ve güncellenmiyor.
+
 # ZipScope 1.0.0
 
 Son ZIP'in **dosya envanterini**, önceden hazırlanmış JSON izin listesiyle

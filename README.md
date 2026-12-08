@@ -1,3 +1,5 @@
+> **Moved:** this tool now lives in [lordms-devtools](https://github.com/Muhammet0-1/lordms-devtools/tree/main/tools/zipscope). This repository is archived and no longer updated.
+
 # ZipScope 1.0.0
 
 Compare a final ZIP's **file inventory** with an independently prepared JSON
